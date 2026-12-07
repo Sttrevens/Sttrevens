@@ -18,7 +18,7 @@ Founder & CEO at [4D Games](https://4dgames.space). I build AI-native games, int
 
 ### Links
 
-- [Website](https://sttrevens.github.io/intro/) ([English](https://sttrevens.github.io/intro/en/))
+- [Website](https://tianjiaowu.com/) ([English](https://tianjiaowu.com/en/))
 - [LinkedIn](https://www.linkedin.com/in/steventianjiaowu/)
 - [WeChat (Chinese)](https://mp.weixin.qq.com/s/lZ8-7zswZP80C0l0gH4m9w)
 - [Zhihu (Chinese)](https://www.zhihu.com/people/si-di-fen-44)
